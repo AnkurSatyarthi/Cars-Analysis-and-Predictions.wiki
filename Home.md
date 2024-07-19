@@ -7,7 +7,11 @@
 
 ### Objective
 
-#### 1.
+#### 1. Relationship between Car's year and their bought Car’s  selling prices
 <img width="998" alt="image" src="https://github.com/user-attachments/assets/2bc4d7bd-4043-490e-9387-3be5bea2d309">
 
-Relationship between Car's year and their bought Car’s  selling prices
+
+
+#### 2. Relationship between Car's km driven and their bought Car’s  selling prices
+<img width="998" alt="image" src="https://github.com/user-attachments/assets/bf2a1a61-f175-47ac-ae63-268f857f2caa">
+
